@@ -136,5 +136,20 @@
     "supertest": "^7.1.0",
     "ts-jest": "^29.3.0",
     "typescript": "5.8.3"
+  },
+  "resolutions": {
+    "**/@walletconnect/core/es-toolkit": "1.54.0",
+    "**/@walletconnect/universal-provider/es-toolkit": "1.54.0",
+    "**/mongoose/mongodb": "6.22.0",
+    "**/@ethersproject/providers/ws": "7.5.16",
+    "**/viem/ws": "8.23.4",
+    "**/engine.io-client/ws": "8.23.4",
+    "**/body-parser/qs": "6.17.2",
+    "**/express/qs": "6.17.2",
+    "**/express/body-parser": "1.20.9",
+    "**/next/postcss": "8.5.35",
+    "**/@clerk/shared/js-cookie": "3.0.8",
+    "**/express/path-to-regexp": "0.1.13",
+    "**/@ethersproject/signing-key/elliptic": "6.6.1"
   }
 }
